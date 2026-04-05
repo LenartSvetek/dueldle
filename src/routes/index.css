@@ -1,0 +1,20 @@
+body {
+    background-color: #181818;
+    color: white;
+    margin: 0;
+    height: 100dvh;
+}
+
+#root {
+    height: 100%;
+}
+
+.flexCenter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #0f172a; /* Slate 900 */
+    background: radial-gradient(circle at top left, #1e293b, #0f172a);
+    padding: 20px
+}
